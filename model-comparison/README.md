@@ -1,6 +1,6 @@
 # California Housing Price Prediction
 
-Maincrafts AI & ML Task 2 compares Linear Regression, Ridge Regression, and a Decision Tree Regressor on the California Housing dataset. The [executed notebook](california_housing_task2.ipynb) includes dataset inspection, feature scaling, model tuning, a comparison table, and an actual-versus-predicted plot.
+This experiment compares Linear Regression, Ridge Regression, and a Decision Tree Regressor on the California Housing dataset. The [executed notebook](california_housing_model_comparison.ipynb) includes dataset inspection, feature scaling, model tuning, a comparison table, and an actual-versus-predicted plot.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ Use Python 3.10 or later. The first notebook run downloads the California Housin
 
 ```bash
 python -m pip install -r requirements.txt
-python -m jupyter lab california_housing_task2.ipynb
+python -m jupyter lab california_housing_model_comparison.ipynb
 ```
 
 Select **Run → Restart Kernel and Run All Cells**.
