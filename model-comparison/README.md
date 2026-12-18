@@ -2,6 +2,8 @@
 
 This experiment compares Linear Regression, Ridge Regression, and a Decision Tree Regressor on the California Housing dataset. The [executed notebook](california_housing_model_comparison.ipynb) includes dataset inspection, feature scaling, model tuning, a comparison table, and an actual-versus-predicted plot.
 
+[Read the PDF report](california_housing_model_comparison_report.pdf) for the methodology, results, and limitations.
+
 ## Run locally
 
 Use Python 3.10 or later. The first notebook run downloads the California Housing dataset through scikit-learn.
